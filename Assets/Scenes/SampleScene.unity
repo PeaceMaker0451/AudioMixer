@@ -1074,6 +1074,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1532317058}
   - component: {fileID: 1532317059}
+  - component: {fileID: 1532317061}
+  - component: {fileID: 1532317060}
   m_Layer: 5
   m_Name: Toggle
   m_TagString: Untagged
@@ -1150,6 +1152,31 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 1
+--- !u!114 &1532317060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532317057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52047dd9c8ebc014b9e9e2893b697c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1532317061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532317057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ed1ebce3e76a8046a75aa203f3b5b84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _group: 0
 --- !u!1 &1642547534
 GameObject:
   m_ObjectHideFlags: 0
